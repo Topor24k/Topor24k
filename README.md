@@ -2,7 +2,7 @@
 
 **FULL-STACK DEVELOPER · CREATIVE BUILDER · COMPUTER SCIENCE STUDENT**
 
-[Portfolio ↗](https://www.kayeen.dev/) &nbsp; · &nbsp; [GitHub](https://github.com/Topor24k) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kayeen-campana-3b778921b/) &nbsp; · &nbsp; [Email](mailto:kayeencampan@gmail.com)
+[Portfolio ↗](https://www.kayeen.dev/) &nbsp; · &nbsp; [GitHub](https://github.com/Topor24k) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kayeen-campa%C3%B1a-3b778921b/) &nbsp; · &nbsp; [Email](mailto:kayeencampana@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Topor24k-git&color=4FA8FF&style=flat-square&label=PROFILE+VIEWS)
 
