@@ -13,18 +13,6 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
-  <img src="./assets/about-dark.svg" width="100%" alt="Keen, Meticulous, Creative — Kayeen Melecio Campaña. B.S. Computer Science student focused on front-end design and development. From Getafe, Bohol, now in Davao. Age 21.">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/foundation-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/foundation-light.svg">
-  <img src="./assets/foundation-dark.svg" width="100%" alt="The person behind the pixels: a 21-year-old Computer Science student from Davao City with a strong foundation in front-end web development, crafting clean, responsive and user-focused interfaces.">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/capabilities-light.svg">
   <img src="./assets/capabilities-dark.svg" width="100%" alt="What I bring to the table: front-end development, UI/UX design, full-stack builds, narrative and writing.">
