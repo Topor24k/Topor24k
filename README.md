@@ -14,12 +14,6 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg">
-  <img src="./assets/marquee-dark.svg" width="100%" alt="Creative Developer, Web Developer, Graphic Designer, Fiction Writer — React, JavaScript, TypeScript, UI/UX, Motion, Full-Stack, WebGL">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
   <img src="./assets/about-dark.svg" width="100%" alt="Keen, Meticulous, Creative — Kayeen Melecio Campaña. B.S. Computer Science student focused on front-end design and development. From Getafe, Bohol, now in Davao. Age 21.">
