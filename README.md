@@ -72,18 +72,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/next-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/next-light.svg">
-  <img src="./assets/next-dark.svg" width="100%" alt="Ready to collaborate? Explore the craft.">
-</picture>
-
-<p align="center">
-  <a href="https://YOUR-PORTFOLIO-URL/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-projects-light.svg"><img src="./assets/btn-projects-dark.svg" height="52" alt="View projects"></picture></a>
-  <a href="https://YOUR-PORTFOLIO-URL/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-contact-light.svg"><img src="./assets/btn-contact-dark.svg" height="52" alt="Get in touch"></picture></a>
-  <a href="https://github.com/Topor24k?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img src="./assets/btn-github-dark.svg" height="52" alt="All repositories"></picture></a>
-</p>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
   <img src="./assets/footer-dark.svg" width="100%" alt="Kayeen Devspace — Kayeen M. Campaña, Davao City, Philippines">
