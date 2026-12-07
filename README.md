@@ -1,78 +1,90 @@
-# Kayeen M. Campana
+<!--
+  KAYEEN DEVSPACE — GitHub profile README
+  Built to match the portfolio: same fonts, colors and layouts.
+  Every section has a dark and a light version that follows the viewer's GitHub theme.
+  Before publishing, replace every https://YOUR-PORTFOLIO-URL with your live portfolio link.
+-->
 
-**FULL-STACK DEVELOPER · CREATIVE BUILDER · COMPUTER SCIENCE STUDENT**
+<a href="https://YOUR-PORTFOLIO-URL">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Kayeen M. Campaña — Creative Developer, Web Developer, Graphic Designer and Fiction Writer from Davao City, Philippines. Open for projects.">
+</picture>
+</a>
 
-[Portfolio ↗](https://www.kayeen.dev/) &nbsp; · &nbsp; [GitHub](https://github.com/Topor24k) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/kayeen-campa%C3%B1a-3b778921b/) &nbsp; · &nbsp; [Email](mailto:kayeencampana@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg">
+  <img src="./assets/marquee-dark.svg" width="100%" alt="Creative Developer, Web Developer, Graphic Designer, Fiction Writer — React, JavaScript, TypeScript, UI/UX, Motion, Full-Stack, WebGL">
+</picture>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Topor24k-git&color=4FA8FF&style=flat-square&label=PROFILE+VIEWS)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+  <img src="./assets/about-dark.svg" width="100%" alt="Keen, Meticulous, Creative — Kayeen Melecio Campaña. B.S. Computer Science student focused on front-end design and development. From Getafe, Bohol, now in Davao. Age 21.">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/foundation-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/foundation-light.svg">
+  <img src="./assets/foundation-dark.svg" width="100%" alt="The person behind the pixels: a 21-year-old Computer Science student from Davao City with a strong foundation in front-end web development, crafting clean, responsive and user-focused interfaces.">
+</picture>
 
-## GOOD WORK STARTS HERE.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/capabilities-light.svg">
+  <img src="./assets/capabilities-dark.svg" width="100%" alt="What I bring to the table: front-end development, UI/UX design, full-stack builds, narrative and writing.">
+</picture>
 
-I'm Kayeen — a Full-Stack Developer and third-year Computer Science student at the University of Mindanao.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/philosophy-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/philosophy-light.svg">
+  <img src="./assets/philosophy-dark.svg" width="100%" alt="Core philosophy: Success is not about doing everything perfectly, but about consistently doing what is best.">
+</picture>
 
-I design and develop digital products, combining frontend experiences with backend engineering to build applications that are functional, scalable, and thoughtfully designed.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-light.svg">
+  <img src="./assets/work-dark.svg" width="100%" alt="Portfolio archive — Selected work">
+</picture>
 
-My work spans client projects, independent products, and collaborative software development. I enjoy turning complex ideas into practical solutions.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/group-client-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/group-client-light.svg">
+  <img src="./assets/group-client-dark.svg" width="100%" alt="Client projects — 02 projects">
+</picture>
 
-**Currently focused on:** Full-Stack Development, Product Engineering, UI/UX, and building meaningful digital products.
+<p align="center">
+  <a href="https://qetsiyah.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-qetsiyah-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-qetsiyah-light.svg"><img src="./assets/card-qetsiyah-dark.svg" width="49%" alt="Qetsiyah — Eco-Park Management System (client project, web platform)"></picture></a>
+  <a href="https://jld-two.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jld-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-jld-light.svg"><img src="./assets/card-jld-dark.svg" width="49%" alt="JLD Subdivision — property management and accounting platform (client project, real estate)"></picture></a>
+</p>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/group-personal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/group-personal-light.svg">
+  <img src="./assets/group-personal-dark.svg" width="100%" alt="Personal projects — 02 projects">
+</picture>
 
-## WHAT I BRING TO THE TABLE
+<p align="center">
+  <a href="https://github.com/Topor24k/Odyssey"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-odyssey-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-odyssey-light.svg"><img src="./assets/card-odyssey-dark.svg" width="49%" alt="Odyssey — Southeast Asia slow-travel platform (personal project)"></picture></a>
+  <a href="https://github.com/Topor24k/Pambuhan-Glamping-Resort"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pambuhan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-pambuhan-light.svg"><img src="./assets/card-pambuhan-dark.svg" width="49%" alt="Pambuhan Glamping Resort — hospitality and reservation platform (personal project)"></picture></a>
+</p>
 
-| 01 — ENGINEERING | 02 — DESIGN | 03 — BUILDING |
-|:---|:---|:---|
-| Frontend Development | Interface Design | Full-Stack Applications |
-| Backend Architecture | User Experience | Software Integration |
-| Database Management | Design Systems | Product Development |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/next-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/next-light.svg">
+  <img src="./assets/next-dark.svg" width="100%" alt="Ready to collaborate? Explore the craft.">
+</picture>
 
----
+<p align="center">
+  <a href="https://YOUR-PORTFOLIO-URL/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-projects-light.svg"><img src="./assets/btn-projects-dark.svg" height="52" alt="View projects"></picture></a>
+  <a href="https://YOUR-PORTFOLIO-URL/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-contact-light.svg"><img src="./assets/btn-contact-dark.svg" height="52" alt="Get in touch"></picture></a>
+  <a href="https://github.com/Topor24k?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img src="./assets/btn-github-dark.svg" height="52" alt="All repositories"></picture></a>
+</p>
 
-## THE TOOLKIT
-
-**PROGRAMMING LANGUAGES**
-
-![Languages](https://skillicons.dev/icons?i=python,java,js,cpp,html,css,php,mysql,r)
-
-**FRAMEWORKS & INFRASTRUCTURE**
-
-![Frameworks](https://skillicons.dev/icons?i=react,nodejs,docker,git,github,supabase,vercel)
-
-**DESIGN & DEVELOPMENT TOOLS**
-
-![Tools](https://skillicons.dev/icons?i=figma,godot,vscode,pycharm,idea,anaconda)
-
----
-
-## BEYOND THE CODE
-
-- Artificial Intelligence & Machine Learning
-- Web Application Architecture
-- Health Technology Innovation
-- Web3 & Emerging Technologies
-- Open-Source Development
-- Game Development & Creative Design
-- Startup Building & Entrepreneurship
-- Technical Writing & Digital Storytelling
-
----
-
-## GITHUB / ACTIVITY
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Topor24k-git&show_icons=true&hide_border=true&title_color=4FA8FF&icon_color=4FA8FF&text_color=9CA3AF&bg_color=00000000&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Topor24k-git&layout=compact&hide_border=true&title_color=4FA8FF&text_color=9CA3AF&bg_color=00000000)
-
----
-
-## LET'S MAKE SOMETHING MATTER.
-
-I'm open to meaningful collaborations, interesting ideas, and opportunities to build things that make a difference.
-
-**[EXPLORE MY PORTFOLIO →](https://www.kayeen.dev/)**
-
-[GitHub](https://github.com/Topor24k) · [LinkedIn](https://www.linkedin.com/in/kayeen-campana-3b778921b/) · [Get in touch](mailto:kayeencampan@gmail.com)
-
-*Designed with intention. Built with purpose. Always evolving.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-dark.svg" width="100%" alt="Kayeen Devspace — Kayeen M. Campaña, Davao City, Philippines">
+</picture>
