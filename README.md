@@ -8,14 +8,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" width="100%" alt="Kayeen M. Campaña — Creative Developer, Web Developer, Graphic Designer and Fiction Writer from Davao City, Philippines. Open for projects.">
+  <img src="./assets/hero-dark.svg" width="100%" alt="Kayeen M. Campaña — Web Developer, Creative Developer and Mobile Developer from Davao City, Philippines. Open for projects.">
 </picture>
 </a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/capabilities-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/capabilities-light.svg">
-  <img src="./assets/capabilities-dark.svg" width="100%" alt="What I bring to the table: front-end development, UI/UX design, full-stack builds, narrative and writing.">
+  <img src="./assets/capabilities-dark.svg" width="100%" alt="What I bring to the table: front-end development, UI/UX design, full-stack builds and mobile development.">
 </picture>
 
 <picture>
@@ -33,12 +33,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/group-client-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/group-client-light.svg">
-  <img src="./assets/group-client-dark.svg" width="100%" alt="Client projects — 02 projects">
+  <img src="./assets/group-client-dark.svg" width="100%" alt="Native Legacy projects — 02 projects">
 </picture>
 
 <p align="center">
-  <a href="https://qetsiyah.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-qetsiyah-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-qetsiyah-light.svg"><img src="./assets/card-qetsiyah-dark.svg" width="49%" alt="Qetsiyah — Eco-Park Management System (client project, web platform)"></picture></a>
-  <a href="https://jld-two.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jld-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-jld-light.svg"><img src="./assets/card-jld-dark.svg" width="49%" alt="JLD Subdivision — property management and accounting platform (client project, real estate)"></picture></a>
+  <a href="https://qetsiyah.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-qetsiyah-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-qetsiyah-light.svg"><img src="./assets/card-qetsiyah-dark.svg" width="49%" alt="Qetsiyah — Eco-Park Management System (Native Legacy project, web platform)"></picture></a>
+  <a href="https://jld-two.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-jld-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-jld-light.svg"><img src="./assets/card-jld-dark.svg" width="49%" alt="JLD Subdivision — property management and accounting platform (Native Legacy project, real estate)"></picture></a>
 </p>
 
 <picture>
